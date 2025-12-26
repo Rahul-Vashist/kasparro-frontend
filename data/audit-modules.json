@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ai_visibility",
+    "name": "AI Visibility",
+    "score": 72,
+    "insights": ["Appears in AI answers"],
+    "issues": ["Low citation frequency"],
+    "recommendations": ["Improve entity mentions"]
+  },
+  {
+    "id": "trust",
+    "name": "Trust & EEAT",
+    "score": 65,
+    "insights": ["Author pages exist"],
+    "issues": ["Weak authority signals"],
+    "recommendations": ["Add expert bios"]
+  }
+]
